@@ -1,0 +1,35 @@
+// Demostración de listas, decimales, booleanos y excepciones
+pecador sumar_lista(nums: [enterorl]) -> enterorl {
+    fistro total = 0;
+    fistro i = 0;
+    kandemor (i < largorl(nums)) {
+        total = total + nums[i];
+        i = i + 1;
+    }
+    taluegolucas total;
+}
+
+pecador principal() -> enterorl {
+    fistro numeros: [enterorl] = [10, 20, 30];
+    empujarl(numeros, 40);
+    jarl(numeros);
+    jarl("Suma total: " + a_textorl(sumar_lista(numeros)));
+
+    fistro ultimo = sacarl(numeros);
+    jarl("Último sacado: " + a_textorl(ultimo));
+    jarl("Longitud restante: " + a_textorl(largorl(numeros)));
+
+    fistro pi: decimarl = 3.14159;
+    fistro es_fistro: booleanorl = sirl;
+    jarl("Pi: " + a_textorl(pi) + ", ¿fistro?: " + a_textorl(es_fistro));
+
+    alataquerl {
+        fistro cero = 0;
+        fistro boom = 10 / cero;
+        jarl(boom);
+    } cuidadorl (err) {
+        jarl("División controlada: " + err);
+    }
+
+    taluegolucas 0;
+}

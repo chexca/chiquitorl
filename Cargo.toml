@@ -1,0 +1,13 @@
+[package]
+name = "chiquitorl"
+version = "0.1.0"
+edition = "2021"
+description = "ChiquitoRL (.cqt) - Lenguaje de programación compilado nativo inspirado en Chiquito de la Calzada"
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "chiquito"
+path = "src/main.rs"
+
+[dependencies]

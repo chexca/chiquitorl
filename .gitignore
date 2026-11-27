@@ -1,0 +1,28 @@
+# Rust / Cargo
+/target/
+Cargo.lock
+
+# Compiled artifacts & local binaries
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.msi
+*.bat
+dist/
+out/
+
+# Generated C files from --emit-c in local testing
+*.cqt.c
+
+# Credentials & env
+*ghtoken*
+.env*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

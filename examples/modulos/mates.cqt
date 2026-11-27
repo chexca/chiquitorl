@@ -1,0 +1,12 @@
+// Módulo reutilizable de matemáticas y utilidades para ChiquitoRL
+pecador cuadrado(x: enterorl) -> enterorl {
+    taluegolucas x * x;
+}
+
+pecador sumar_todos(nums: [enterorl]) -> enterorl {
+    fistro total = 0;
+    grijander (n en nums) {
+        total = total + n;
+    }
+    taluegolucas total;
+}

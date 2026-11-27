@@ -1,0 +1,25 @@
+// Demostración de módulos multifichero (importarl), diccionarios (maparl) y grijander (for-in)
+importarl "mates.cqt";
+
+pecador principal() -> enterorl {
+    fistro nums = [2, 3, 4];
+    jarl("Suma importada: " + a_textorl(sumar_todos(nums)));
+    jarl("Cuadrado de 7: " + a_textorl(cuadrado(7)));
+
+    fistro puntuaciones: maparl[textorl, enterorl] = maparl("chiquito": 100, "lucas": 85);
+    puntuaciones["torpedo"] = 95;
+
+    jarl("Total jugadores: " + a_textorl(largorl(puntuaciones)));
+    jarl("¿Está lucas?: " + a_textorl(tiene(puntuaciones, "lucas")));
+
+    fistro suma_puntos = 0;
+    grijander (nombre en claves(puntuaciones)) {
+        suma_puntos = suma_puntos + puntuaciones[nombre];
+    }
+    jarl("Suma de puntuaciones: " + a_textorl(suma_puntos));
+
+    quitarl(puntuaciones, "lucas");
+    jarl("Tras quitar a lucas, quedan: " + a_textorl(largorl(puntuaciones)));
+
+    taluegolucas 0;
+}

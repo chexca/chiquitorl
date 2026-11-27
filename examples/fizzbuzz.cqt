@@ -1,0 +1,21 @@
+// FizzBuzz al estilo ChiquitoRL
+pecador fizzbuzz(hasta: enterorl) -> nadarl {
+    fistro i = 1;
+    kandemor (i <= hasta) {
+        tedacuen (i % 15 == 0) {
+            jarl("FistroBuzzz!");
+        } sinorl tedacuen (i % 3 == 0) {
+            jarl("Fistro");
+        } sinorl tedacuen (i % 5 == 0) {
+            jarl("Pecador");
+        } sinorl {
+            jarl(i);
+        }
+        i = i + 1;
+    }
+}
+
+pecador principal() -> enterorl {
+    fizzbuzz(30);
+    taluegolucas 0;
+}

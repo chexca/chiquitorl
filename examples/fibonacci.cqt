@@ -1,0 +1,28 @@
+// Fibonacci recursivo con control de excepciones nopuedor / alataquerl / cuidadorl
+pecador fibonacci(n: enterorl) -> enterorl {
+    tedacuen (n < 0) {
+        nopuedor("¡No puedes pedir un Fibonacci negativo, pecador de la pradera!");
+    }
+    tedacuen (n <= 1) {
+        taluegolucas n;
+    }
+    taluegolucas fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+pecador principal() -> enterorl {
+    porlagloria limite = 10;
+    fistro i = 0;
+
+    kandemor (i <= limite) {
+        jarl("fib(" + a_textorl(i) + ") = " + a_textorl(fibonacci(i)));
+        i = i + 1;
+    }
+
+    alataquerl {
+        jarl(fibonacci(-3));
+    } cuidadorl (err) {
+        jarl("Atrapado a tiempo, cobarderl: " + err);
+    }
+
+    taluegolucas 0;
+}

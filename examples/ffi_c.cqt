@@ -1,0 +1,11 @@
+// Llamar funciones nativas de C desde ChiquitoRL con externorl + subprocesos con ejecutarl
+externorl pecador sqrt(x: decimarl) -> decimarl;
+externorl pecador fabs(x: decimarl) -> decimarl;
+
+pecador principal() -> enterorl {
+    fistro r = sqrt(81.0);
+    fistro a = fabs(-42.5);
+    jarl("sqrt(81.0) desde C = " + a_textorl(r));
+    jarl("fabs(-42.5) desde C = " + a_textorl(a));
+    taluegolucas 0;
+}

@@ -1,0 +1,21 @@
+// Demostración de Arenas Automáticas:
+// Construye y procesa 1.000.000 de cadenas temporales con 0 malloc/free en el bucle
+// y promoción automática al retornar desde un pecador.
+
+pecador construir_saludo(n: enterorl) -> textorl {
+    fistro prefijo = "fistro-";
+    fistro sufijo = "-pecador";
+    taluegolucas prefijo + a_textorl(n) + sufijo;
+}
+
+pecador principal() -> enterorl {
+    fistro total_chars = 0;
+    fistro i = 0;
+    kandemor (i < 1000000) {
+        fistro s = construir_saludo(i);
+        total_chars = total_chars + largorl(s);
+        i = i + 1;
+    }
+    jarl("Caracteres procesados: " + a_textorl(total_chars));
+    taluegolucas 0;
+}

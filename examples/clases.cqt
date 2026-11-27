@@ -1,0 +1,67 @@
+// Demostración de Programación Orientada a Objetos en ChiquitoRL:
+// condemor (class), paparl (extends / super), parirl (constructor), yorl (self)
+
+condemor Animal {
+    nombre: textorl;
+    edad: enterorl;
+
+    parirl(yorl, nombre: textorl, edad: enterorl) {
+        yorl.nombre = nombre;
+        yorl.edad = edad;
+    }
+
+    pecador hablar(yorl) -> nadarl {
+        jarl("Soy " + yorl.nombre + " (" + a_textorl(yorl.edad) + " años)");
+    }
+
+    pecador describir(yorl) -> textorl {
+        taluegolucas yorl.nombre;
+    }
+}
+
+condemor Perro paparl Animal {
+    raza: textorl;
+
+    parirl(yorl, nombre: textorl, edad: enterorl, raza: textorl) {
+        paparl.parirl(nombre, edad);
+        yorl.raza = raza;
+    }
+
+    pecador hablar(yorl) -> nadarl {
+        paparl.hablar();
+        jarl("¡Guau, fistro! Soy un " + yorl.raza);
+    }
+}
+
+condemor Gato paparl Animal {
+    vidas: enterorl;
+
+    parirl(yorl, nombre: textorl, edad: enterorl) {
+        paparl.parirl(nombre, edad);
+        yorl.vidas = 7;
+    }
+
+    pecador hablar(yorl) -> nadarl {
+        jarl("¡Miaurl! Me llamo " + yorl.nombre + " y me quedan " + a_textorl(yorl.vidas) + " vidas");
+    }
+}
+
+pecador presentar(bicho: Animal) -> nadarl {
+    jarl("--- Presentando a " + bicho.describir() + " ---");
+    bicho.hablar();
+}
+
+pecador principal() -> enterorl {
+    fistro toby = Perro("Toby", 4, "Podenco");
+    fistro michi = Gato("Michi", 2);
+
+    // Polimorfismo real: ambos se pasan como Animal y ejecutan su propio hablar()
+    presentar(toby);
+    presentar(michi);
+
+    // Mutación de campo heredado
+    toby.edad = 5;
+    jarl("Toby ahora tiene: " + a_textorl(toby.edad));
+
+    taluegolucas 0;
+}

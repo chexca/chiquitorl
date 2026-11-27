@@ -1,0 +1,32 @@
+// Demostración de Stdlib: ficheros, utilidades de texto, tiempo y argumentos CLI
+pecador principal() -> enterorl {
+    fistro inicio = tiempo_ms();
+    fistro ruta = "chiquito_demo_tmp.txt";
+
+    escribir_ficherorl(ruta, "  fistro,pecador,cobarderl  \n");
+    anadir_ficherorl(ruta, "jarl,no puedor,hasta luego lucas\n");
+
+    tedacuen (existe_ficherorl(ruta)) {
+        fistro contenido = leer_ficherorl(ruta);
+        fistro lineas = partirl(recortarl(contenido), "\n");
+        jarl("Líneas leídas: " + a_textorl(largorl(lineas)));
+
+        fistro primera = recortarl(lineas[0]);
+        fistro palabras = partirl(primera, ",");
+        jarl("Primera línea en mayúsculas: " + granderl(primera));
+        jarl("Palabras en línea 1: " + a_textorl(largorl(palabras)));
+        jarl("¿Contiene 'pecador'?: " + a_textorl(tienerl(primera, "pecador")));
+        jarl("Reemplazado: " + reemplazarl(primera, "cobarderl", "valienterl"));
+    }
+
+    borrar_ficherorl(ruta);
+    jarl("¿Sigue existiendo tras borrar?: " + a_textorl(existe_ficherorl(ruta)));
+
+    fistro args = traepacarl();
+    jarl("Argumentos recibidos: " + a_textorl(largorl(args)));
+
+    fistro duracion = tiempo_ms() - inicio;
+    jarl("Hecho en " + a_textorl(duracion) + " ms");
+
+    taluegolucas 0;
+}

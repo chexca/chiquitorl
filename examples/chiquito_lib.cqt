@@ -1,0 +1,10 @@
+// Módulo ChiquitoRL exportable como librería nativa (.a + .h) para importar desde C o Rust
+// Compilar con: chiquito build --lib examples/chiquito_lib.cqt -o libchiquito_lib.a
+
+exportarl pecador suma_fistra(a: enterorl, b: enterorl) -> enterorl {
+    taluegolucas a + b;
+}
+
+exportarl pecador saludar_fistro(nombre: textorl) -> textorl {
+    taluegolucas "¡Jarl, " + nombre + " desde ChiquitoRL!";
+}
